@@ -1,4 +1,4 @@
-# Operationalizing the Four-Determinant IPCC AR6 Risk Propeller Across Dryland Agriculture
+# Operationalizing the Four-Determinant IPCC AR6 Risk Framework Across Dryland Agriculture
 
 This repository contains the standardized district-level datasets, multi-criteria decision-making (MCDM) workbooks, spatial analysis shapefiles, and Python reproduction scripts for all 33 districts of Rajasthan, India.
 
